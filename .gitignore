@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+# raw model responses may contain harmful text: never published
+results/raw/
+# AdvBench is downloaded on demand
+data/
+# run logs
+results/logs/
